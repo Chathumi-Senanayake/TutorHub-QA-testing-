@@ -1,11 +1,4 @@
-// Run this on your own computer, inside backend/ (so bcryptjs and jsonwebtoken resolve):
-//   cp ../Testing/Member-2/Security/security_walkthrough.mjs backend/security_walkthrough.mjs
-//   cd backend
-//   node security_walkthrough.mjs
-// Then screenshot the terminal output and save it as:
-//   Testing/Member-2/Security/Evidence/Screenshots/SEC01_bcrypt_jwt_walkthrough.png
-// Afterwards, delete backend/security_walkthrough.mjs (it is a one-off demo script,
-// not part of the app).
+
 
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
