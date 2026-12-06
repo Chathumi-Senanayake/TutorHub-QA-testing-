@@ -29,14 +29,12 @@ which has the exact file names, what to click through, and the naming convention
 | # | Owner | Folder | What |
 |---|---|---|---|
 | 1 | Member 1 | `Member-1/Test-Cases/Evidence/Screenshots/` | Manual UI walkthrough for TC-09, TC-13, TC-21 (create class, quiz CRUD, full signup→quiz→progress flow) |
-| 2 | Member 2 | `Member-2/Security/Evidence/Screenshots/` | *(optional)* NoSQL-injection attempt, blocked-without-token, cross-student-access-blocked |
-| 3 | Member 2 | `Member-2/Performance/Evidence/Screenshots/` | *(optional)* Real JMeter run against DB-backed routes |
-| 4 | Member 4 | `Member-4/Automation/API/Evidence/Screenshots/` | **Most important one** — real Postman collection run + Newman terminal output |
-| 5 | Member 5 | `Member-5/Quality-Metrics/Evidence/Screenshots/` | Coverage terminal/HTML screenshot (quick, no DB needed) + *(optional)* real SonarQube dashboard |
+| 2 | Member 4 | `Member-4/Automation/API/Evidence/Screenshots/` | **Most important one** — real Postman collection run + Newman terminal output |
+| 3 | Member 5 | `Member-5/Quality-Metrics/Evidence/Screenshots/` | Coverage terminal/HTML screenshot (quick, no DB needed) + *(optional)* real SonarQube dashboard |
 
-Rows 1, 4 and 5's coverage screenshot are the ones worth prioritising before submission —
+Rows 1, 2 and 3's coverage screenshot are the ones worth prioritising before submission —
 they're quick and directly back up test cases that are currently just "Ready-to-run" on
-paper. Rows 2, 3 and 5's SonarQube screenshot are optional extra depth if there's time.
+paper. Row 3's SonarQube screenshot is optional extra depth if there's time.
 
 ## One-time setup needed before any of the above
 

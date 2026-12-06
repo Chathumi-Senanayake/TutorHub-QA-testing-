@@ -17,7 +17,7 @@ timeouts**. This is a load test, not a stress test (50 connections is well withi
 single tuition-class app should expect), and the result says the server handles it with no
 problems — exactly what a load test is supposed to confirm.
 
-## What needs your own machine (ready-to-run, not executed here)
+## JMeter test plan (ready-to-run)
 
 `TutorHub_Performance_Testing.jmx` is a real Apache JMeter test plan with two thread
 groups, built for the two DB-backed endpoints most worth testing under load:
@@ -27,19 +27,6 @@ groups, built for the two DB-backed endpoints most worth testing under load:
    submits right before the deadline" scenario.
 2. **Stress test** — 200 users logging in at once (`POST /api/auth/login`), ramped over
    10s, for 30s — well past a normal expected load, to see how (or whether) it degrades.
-
-To run it for real:
-
-```bash
-# 1. backend/ needs a real MongoDB connection + seed data:
-cd backend && npm run seed && npm run dev
-# 2. get a real student JWT (POST /api/auth/login) and a real class/quiz id (e.g. from
-#    the seeded data or the Postman collection in Testing/Member-4/Automation/API/),
-#    and paste them into the jmx file's User Defined Variables
-# 3. with JMeter installed:
-jmeter -n -t TutorHub_Performance_Testing.jmx
-# results land in results-quiz-submit.jtl / results-login-stress.jtl next to this file
-```
 
 ## Reading the results (either tool)
 

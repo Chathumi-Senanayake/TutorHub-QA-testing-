@@ -72,7 +72,4 @@ just inside the function call), CORS header behaviour, rate-limiting (TutorHub c
 has none — worth a line in the report's "future work"), and NoSQL-injection-style checks on
 free-text fields (`name`, `description`, notice `body`, etc. — Mongoose's schema typing
 already blocks most of the classic `{"$gt": ""}` style NoSQL injection on fields typed as
-`String`, since Mongoose casts the query value to the field's declared type, but this is
-worth a manual check once the server is running: see the "Security" folder of the
-Postman collection in `Testing/Member-4/Automation/API/` for a few requests to try with
-injection-style payloads in the `name`/`description` fields).
+`String`, since Mongoose casts the query value to the field's declared type).
